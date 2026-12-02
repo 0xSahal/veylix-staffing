@@ -13,6 +13,10 @@ export const metadata = createPageMetadata({
   path: routes.testimonials,
 })
 
+// The candidate video story is hidden for now. Set this to `true` to bring it back.
+// The section component, its data and the video files are all still in place.
+const SHOW_VIDEO_TESTIMONIAL = false
+
 export default function TestimonialsPage(): React.ReactNode {
   return (
     <main>
@@ -34,7 +38,7 @@ export default function TestimonialsPage(): React.ReactNode {
         </div>
       </section>
 
-      <VideoTestimonialSection />
+      {SHOW_VIDEO_TESTIMONIAL && <VideoTestimonialSection />}
 
       <section className="section-vx bg-vx-off">
         <div className="container-vx grid grid-cols-1 gap-6 md:grid-cols-2 lg:grid-cols-3">
