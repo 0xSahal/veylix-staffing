@@ -6,14 +6,15 @@ export type TestimonialData = {
   quote: string
   name: string
   title: string
-  avatarSeed: string
+  /** pravatar.cc image number (1–70). Pick one that fits the person's name. */
+  avatarId: number
 }
 
 export default function TestimonialCard({
   quote,
   name,
   title,
-  avatarSeed,
+  avatarId,
 }: TestimonialData): React.ReactNode {
   return (
     <article className="flex h-full flex-col rounded-card border border-vx-border bg-white p-6 shadow-card">
@@ -23,7 +24,7 @@ export default function TestimonialCard({
       </p>
       <div className="mt-6 flex items-center gap-4 border-t border-vx-border pt-6">
         <Image
-          src={`https://i.pravatar.cc/80?u=${avatarSeed}`}
+          src={`https://i.pravatar.cc/80?img=${avatarId}`}
           alt=""
           width={48}
           height={48}

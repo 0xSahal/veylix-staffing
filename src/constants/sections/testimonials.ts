@@ -22,11 +22,11 @@ export const TESTIMONIALS: Testimonial[] = [
     result: '8 of 9 Still Retained · 14 Months',
     quote:
       "We needed to scale our customer success team from six to fifteen people. Veylix sent us nine candidates. Eight of them are still with us over a year later. That's not a coincidence. That's a process that actually works.",
-    name: 'Priya Menon',
+    name: 'Rachel Bennett',
     title: 'VP Operations · Northline Group',
     avatar:
       'https://images.unsplash.com/photo-1573496359142-b8d87734a5a2?w=48&q=80&fit=crop&crop=face',
-    alt: 'Priya Menon, VP Operations at Northline Group',
+    alt: 'Rachel Bennett, VP Operations at Northline Group',
   },
   {
     result: '0 → 22 Hires · 8 Weeks',
